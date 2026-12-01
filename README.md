@@ -65,8 +65,12 @@ I'm a software engineer who loves turning ideas into products that are **simple 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrprince-webkul&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight" alt="Prince's GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=mrprince-webkul&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img height="180" src="https://streak-stats.demolab.com?user=mrprince-webkul&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
