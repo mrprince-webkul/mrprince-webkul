@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hi, I'm Prince">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#141a3a"/>
+      <stop offset="1" stop-color="#1e1035"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36bcf7"/>
+      <stop offset="0.5" stop-color="#8b7cf6"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#36bcf7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#36bcf7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+    <style>
+      .orbA { animation: driftA 12s ease-in-out infinite alternate; }
+      .orbB { animation: driftB 14s ease-in-out infinite alternate; }
+      .fade1 { opacity: 0; animation: up 0.9s ease-out 0.1s forwards; }
+      .fade2 { opacity: 0; animation: up 0.9s ease-out 0.45s forwards; }
+      .fade3 { opacity: 0; animation: up 0.9s ease-out 0.8s forwards; }
+      .hand { transform-origin: 70% 70%; transform-box: fill-box; animation: wave 2.4s ease-in-out 1.2s infinite; }
+      .twinkle { animation: tw 3s ease-in-out infinite; }
+      .twinkle.d2 { animation-delay: 1s; } .twinkle.d3 { animation-delay: 2s; }
+      @keyframes driftA { to { transform: translate(80px, 30px); } }
+      @keyframes driftB { to { transform: translate(-90px, -25px); } }
+      @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes wave { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(16deg); } 20%,40% { transform: rotate(-8deg); } }
+      @keyframes tw { 0%,100% { opacity: 0.2; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle class="orbA" cx="180" cy="60" r="220" fill="url(#glowA)"/>
+    <circle class="orbB" cx="1030" cy="280" r="240" fill="url(#glowB)"/>
+    <g fill="#ffffff">
+      <circle class="twinkle" cx="1040" cy="70" r="2"/>
+      <circle class="twinkle d2" cx="1110" cy="130" r="1.6"/>
+      <circle class="twinkle d3" cx="980" cy="120" r="1.4"/>
+      <circle class="twinkle d2" cx="140" cy="250" r="1.6"/>
+      <circle class="twinkle" cx="230" cy="210" r="1.2"/>
+      <circle class="twinkle d3" cx="90" cy="120" r="1.4"/>
+    </g>
+    <rect x="0.5" y="0.5" width="1199" height="319" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g class="fade1">
+      <rect x="488" y="58" width="224" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#36bcf7" stroke-opacity="0.45"/>
+      <circle cx="512" cy="75" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="608" y="81" font-size="15" font-weight="600" fill="#cbd5e1" letter-spacing="1">OPEN TO COLLAB</text>
+    </g>
+    <g class="fade2">
+      <text x="575" y="172" font-size="72" font-weight="800" fill="#f8fafc">Hi, I'm <tspan fill="url(#name)">Prince</tspan></text>
+      <text class="hand" x="880" y="168" font-size="60">👋</text>
+    </g>
+    <g class="fade3">
+      <text x="600" y="222" font-size="22" font-weight="500" fill="#94a3b8" letter-spacing="0.5">Software Engineer  ·  Builder  ·  Problem Solver</text>
+      <rect x="540" y="248" width="120" height="4" rx="2" fill="url(#name)"/>
+    </g>
+  </g>
+</svg>
